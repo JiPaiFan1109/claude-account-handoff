@@ -132,6 +132,8 @@ class FakeComputer(unittest.TestCase):
     def tree(self, top):
         out = {}
         for base, _, names in os.walk(top):
+            if os.path.join("Microsoft", "Windows", "PowerShell") in base:
+                continue  # PowerShell 首次启动时自己写的缓存，不是安装程序改的
             for n in names:
                 p = os.path.join(base, n)
                 out[os.path.relpath(p, top)] = self.get(p)
