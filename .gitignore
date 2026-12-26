@@ -1,0 +1,13 @@
+.work/
+__pycache__/
+*.pyc
+config.json
+!config.example.json
+skill/tests/tmp*/
+skill/tests/t-*/
+*.bak-account-handoff-*
+.installed.json
+设置备份/
+对话存档/
+总目录.md
+最近一次错误.txt
